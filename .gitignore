@@ -1,0 +1,20 @@
+# Environment and secrets
+.env
+venv/
+.venv/
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local data and uploaded documents
+data/
+vectorstore/
+uploads/
+
+# Local databases
+*.db
+
+# System files
+.DS_Store
