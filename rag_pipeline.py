@@ -1,6 +1,7 @@
 
 import os
 from dotenv import load_dotenv
+import streamlit as st
 
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_chroma import Chroma
@@ -10,7 +11,10 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 # Load API key from .env file
 load_dotenv()
 
-GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
+try:
+    GOOGLE_API_KEY = st.secrets["GOOGLE_API_KEY"]
+except (KeyError, FileNotFoundError):
+    GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY")
 
 
 # Check API key
