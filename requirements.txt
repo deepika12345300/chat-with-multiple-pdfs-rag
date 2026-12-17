@@ -1,11 +1,9 @@
 streamlit
-langchain
 langchain-community
 langchain-chroma
 langchain-huggingface
 langchain-google-genai
 langchain-text-splitters
-chromadb
 sentence-transformers
 pypdf
 python-dotenv
